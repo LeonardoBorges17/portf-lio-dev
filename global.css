@@ -13,6 +13,10 @@
     -moz-osx-font-smoothing: grayscale;
 }
 
+.container {
+    max-width: 1040px;
+}
+
 :root {
     /* Principal */
     --color-red: #E3646E;
