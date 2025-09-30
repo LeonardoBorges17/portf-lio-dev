@@ -1,3 +1,5 @@
+/* About me */
+
 #about-me {
     background-image: url(assets/Background_Intro.png);
     background-size: cover;
@@ -28,7 +30,7 @@
     height: 87px;
     border-radius: 50%;
     overflow: hidden;
-    border: 1.5px solid #e83e8c;
+    border: 1.5px solid var(--color-red);
     display: flex;
     align-items: center;
     justify-content: center;
@@ -135,4 +137,84 @@
     height: 32px;
     fill: var(--gray-300);
     margin-bottom: 57px;
+}
+
+/* My Jobs */
+
+#my-jobs {
+    background-color: var(--gray-500);
+}
+
+#jobs>p,
+#jobs>h2 {
+    text-align: center;
+}
+
+#jobs>p {
+    color: var(--color-red);
+    font: var(--subtitle);
+    padding-top: 72px;
+    margin-bottom: 8px;
+}
+
+#jobs>h2 {
+    color: var(--gray-100);
+    font: var(--title-md);
+}
+
+.projetos {
+    background-color: var(--gray-400);
+    display: flex;
+    flex-direction: column;
+    border-radius: 12px;
+    padding: 12px 12px 17px 12px;
+}
+
+.projetos img {
+    width: 306px;
+    height: 156px;
+    align-self: center;
+    border-radius: 8px;
+}
+
+.projetos>h3 {
+    color: var(--gray-100);
+    font: var(--title-sm);
+    margin-top: 24px;
+    margin-bottom: 8px;
+}
+
+.projetos>p {
+    color: var(--gray-200);
+    font: var(--text-sm);
+}
+
+#projetos {
+    display: grid;
+    gap: 24px;
+    grid-template-areas: 
+        "travelgram techNews receita"
+        "zingen refund turismo"
+    ;
+    margin-top: 56px;
+    padding-bottom: 144px;
+}
+
+.travelgram {
+    grid-area: travelgram;
+}
+.techNews {
+    grid-area: techNews;
+}
+.receita {
+    grid-area: receita;
+}
+.zingen {
+    grid-area: zingen;
+}
+.refund {
+    grid-area: refund;
+}
+.turismo {
+    grid-area: turismo;
 }
