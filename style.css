@@ -1,0 +1,138 @@
+#about-me {
+    background-image: url(assets/Background_Intro.png);
+    background-size: cover;
+    background-position: top;
+    height: 750px;
+}
+
+#about-me>.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#div-group {
+    margin-bottom: 56px;
+    margin-top: 128px;
+}
+
+#icone {
+    position: relative;
+    display: inline-block;
+    margin: auto;
+}
+
+#imagem-de-perfil {
+    position: relative;
+    width: 87px;
+    height: 87px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 1.5px solid #e83e8c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: transparent;
+}
+
+#imagem-perfil {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    padding: 5px;
+}
+
+#icone-code {
+    position: absolute;
+    bottom: 0px;
+    right: -4px;
+    height: 27px;
+    width: 35px;
+}
+
+#info {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+#info p:nth-child(1) {
+    color: var(--gray-200);
+    font: var(--subtitle);
+    margin-bottom: 8px;
+}
+
+#info span:nth-child(1) {
+    color: var(--color-red);
+}
+
+#info h1 {
+    color: var(--gray-100);
+    font: var(--title-lg);
+    margin-bottom: 20px;
+}
+
+#info p:nth-child(3) {
+    color: var(--gray-300);
+    font: var(--text-sm);
+}
+
+#skills {
+    margin-bottom: 94px;
+}
+
+#skills ul {
+    display: flex;
+    gap: 16px;
+    list-style: none;
+}
+
+#skills li {
+    color: var(--gray-200);
+    font: var(--text-md);
+    background-color: var(--gray-400);
+    padding: 8px 16px;
+    border-radius: 20px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    align-items: center;
+}
+
+#skills li img {
+    width: 24px;
+    height: 24px;
+}
+
+#github path{
+    fill: var(--gray-200);
+}
+
+#html path{
+    fill: var(--color-red);
+}
+
+#css path {
+    fill: var(--color-blue);
+}
+
+#js path {
+    fill: var(--color-yellow);
+}
+
+#react path {
+    fill: var(--color-blue);
+}
+
+#node path {
+    fill: var(--color-green);
+}
+
+
+#seta {
+    width: 32px;
+    height: 32px;
+    fill: var(--gray-300);
+    margin-bottom: 57px;
+}

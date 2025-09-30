@@ -15,6 +15,7 @@
 
 .container {
     max-width: 1040px;
+    margin: auto;
 }
 
 :root {
@@ -34,17 +35,17 @@
     --gray-600: #0D0E11;
 
     /* fontes */
-    --font-family-asap: "Asap", "Sans serif";
-    --title-lg: bold 56px 120% var(--font-family-asap);
-    --title-md: bold 24px 120% var(--font-family-asap);
-    --title-sm: bold 16px 120% var(--font-family-asap);
+    --font-family-asap: "Asap", Sans-serif;
+    --title-lg: bold 56px/120% var(--font-family-asap);
+    --title-md: bold 24px/120% var(--font-family-asap);
+    --title-sm: bold 16px/120% var(--font-family-asap);
 
-    --font-family-inconsolata: "Inconsolata", "Sans serif";
-    --title-subtitle: regular 20px 120% var(--font-family-inconsolata);
+    --font-family-inconsolata: "Inconsolata", Sans-serif;
+    --subtitle: normal 20px/120% var(--font-family-inconsolata);
     
-    --font-family-mavenpro: "Maven pro", "Sans serif";
-    --text-md: regular 16px 140% var(--font-family-mavenpro);
-    --text-sm: regular 14px 140% var(--font-family-mavenpro);
+    --font-family-mavenpro: "Maven pro", Sans-serif;
+    --text-md: normal 16px/140% var(--font-family-mavenpro);
+    --text-sm: normal 14px/140% var(--font-family-mavenpro);
 
 
 }
